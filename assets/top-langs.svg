@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="320" viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top languages card">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" rx="16" ry="16" width="599" height="319" fill="url(#bg)" stroke="#30363d"/>
+  <text x="28" y="42" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Arun-kushwaha007 • Top Languages</text>
+  <rect x="28" y="70" width="544" height="18" rx="9" fill="#21262d"/>
+  <rect x="28.00" y="70" width="195.38" height="18" fill="#58a6ff"/>
+    <rect x="223.38" y="70" width="153.62" height="18" fill="#ff6b35"/>
+    <rect x="376.99" y="70" width="58.77" height="18" fill="#3fb950"/>
+    <rect x="435.76" y="70" width="46.68" height="18" fill="#d2a8ff"/>
+    <rect x="482.44" y="70" width="41.07" height="18" fill="#f2cc60"/>
+    <rect x="523.52" y="70" width="21.42" height="18" fill="#7ee787"/>
+    <rect x="544.93" y="70" width="13.32" height="18" fill="#ffa657"/>
+    <rect x="558.25" y="70" width="7.41" height="18" fill="#79c0ff"/>
+
+  <rect x="28" y="121" width="10" height="10" rx="2" fill="#58a6ff"/>
+    <text x="44" y="132" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">JavaScript 35.9%</text>
+    <rect x="28" y="155" width="10" height="10" rx="2" fill="#ff6b35"/>
+    <text x="44" y="166" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">TypeScript 28.2%</text>
+    <rect x="28" y="189" width="10" height="10" rx="2" fill="#3fb950"/>
+    <text x="44" y="200" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">HTML 10.8%</text>
+    <rect x="28" y="223" width="10" height="10" rx="2" fill="#d2a8ff"/>
+    <text x="44" y="234" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">C# 8.6%</text>
+    <rect x="303" y="121" width="10" height="10" rx="2" fill="#f2cc60"/>
+    <text x="319" y="132" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">Rust 7.6%</text>
+    <rect x="303" y="155" width="10" height="10" rx="2" fill="#7ee787"/>
+    <text x="319" y="166" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">CSS 3.9%</text>
+    <rect x="303" y="189" width="10" height="10" rx="2" fill="#ffa657"/>
+    <text x="319" y="200" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">ShaderLab 2.4%</text>
+    <rect x="303" y="223" width="10" height="10" rx="2" fill="#79c0ff"/>
+    <text x="319" y="234" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="14">Python 1.4%</text>
+
+  <text x="28" y="286" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="13">Based on repo language bytes • Updated: 2026-12-25 18:30 UTC</text>
+</svg>
